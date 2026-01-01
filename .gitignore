@@ -22,3 +22,6 @@ thumbs.db
 
 openl3/models/*
 openl3_*.h5
+
+# Exported models (build artifacts)
+exported_models/
